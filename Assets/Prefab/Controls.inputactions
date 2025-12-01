@@ -1,0 +1,76 @@
+{
+    "name": "Controls",
+    "maps": [
+        {
+            "name": "Gameplay",
+            "id": "82a967d4-5417-4dfe-a6ba-f4e17ac597d2",
+            "actions": [
+                {
+                    "name": "Point",
+                    "type": "Value",
+                    "id": "70e1bf71-989d-464b-b9b0-a5bde3d132b5",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "Click",
+                    "type": "Button",
+                    "id": "ad5518ca-4167-4237-aec3-09604f01981f",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "bafe2b89-c226-4b1c-ae7a-9c6ac7e358ba",
+                    "path": "Mouse/Position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Point",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "eb41c08e-e93d-429b-bd0d-0b2b058b2b4a",
+                    "path": "Touchscreen/Position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Point",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a82e5d43-1541-46c8-b822-fc5e35ded46e",
+                    "path": "Mouse/LeftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b38aeaf6-fe3e-4d0c-af27-7e904eceeb6c",
+                    "path": "Touchscreen/Press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
